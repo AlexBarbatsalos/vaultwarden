@@ -1,0 +1,7 @@
+services:
+  vaultwarden:
+    ports:
+      - "8080:80"
+  db:
+    ports:
+      - "5432:5432"
